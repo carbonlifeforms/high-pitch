@@ -1,0 +1,14 @@
+name = "High Pitch"
+theme = "custom"
+
+[[plugin]]
+id = "pages"
+version = 2
+
+[[plugin]]
+id = "front"
+version = 1
+
+[[plugin]]
+id = "works"
+version = 1

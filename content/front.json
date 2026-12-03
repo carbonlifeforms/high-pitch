@@ -1,0 +1,12 @@
+{
+  "singletons": {
+    "home": {
+      "id": "singleton",
+      "values": {
+        "name": "High Pitch",
+        "line": "Roofs, from the ridge to the gutter.",
+        "area": "We drive as far as the ring road."
+      }
+    }
+  }
+}

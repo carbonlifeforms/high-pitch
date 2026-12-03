@@ -1,0 +1,57 @@
+{
+  "collections": {
+    "works": [
+      {
+        "id": "ridge",
+        "values": {
+          "title": "The chapel roof",
+          "slug": "the-chapel-roof",
+          "year": "2024",
+          "band": "Roof",
+          "position": "01",
+          "summary": "The ridge was tired. We stripped it and laid it again.",
+          "image": {
+            "path": "media/b1/b112fb5b3c86aca7d487e1cf2e7fe45186ddd91e65413703bd39915a93022f88.jpg",
+            "alt": "A wet slate ridge."
+          },
+          "body": "The ridge was tired. We stripped it and laid it again.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "valley",
+        "values": {
+          "title": "A lead valley",
+          "slug": "a-lead-valley",
+          "year": "2025",
+          "band": "Roof",
+          "position": "02",
+          "summary": "The old lead had split. The new piece is longer than the old one.",
+          "image": {
+            "path": "media/d9/d98b70cef2afcc6461ae55a1a9102fa0b54add9fc8f6c87f357cbaeda045f12a.jpg",
+            "alt": "A lead valley between two old roofs."
+          },
+          "body": "The old lead had split. The new piece is longer than the old one.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "stack",
+        "values": {
+          "title": "The chimney",
+          "slug": "the-chimney",
+          "year": "2026",
+          "band": "Roof",
+          "position": "03",
+          "summary": "Repointed from the scaffold, in a week of dry weather.",
+          "image": {
+            "path": "media/82/825219eff9738ad5e6c038801a076aef8b406c5dadd5ba43aaab787d58280030.jpg",
+            "alt": "A brick chimney with fresh mortar."
+          },
+          "body": "Repointed from the scaffold, in a week of dry weather.",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

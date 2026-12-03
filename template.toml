@@ -1,0 +1,11 @@
+title = "High Pitch"
+author = "SiteMill"
+source = "https://github.com/carbonlifeforms/high-pitch"
+release = "v1.0.0"
+order = 6
+tags = ["trade"]
+screenshots = ["screenshots/home.jpg"]
+
+description = """
+A roofing crew. The jobs, the area they will drive, and how a job starts.
+"""
