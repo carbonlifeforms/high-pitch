@@ -1,7 +1,7 @@
 title = "High Pitch"
 author = "SiteMill"
 source = "https://github.com/carbonlifeforms/high-pitch"
-release = "v1.0.0"
+release = "v1.1.0"
 order = 6
 tags = ["trade"]
 screenshots = ["screenshots/home.jpg"]

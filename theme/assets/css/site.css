@@ -25,10 +25,10 @@
 }
 
 :root {
-  --paper: #e7e1d6;
-  --ink: #1c1915;
-  --accent: #8a4b2f;
-  --line: rgba(28,25,21,0.2);
+  --paper: #1c2836;
+  --ink: #f3efe6;
+  --accent: #f0b429;
+  --line: rgba(243,239,230,0.28);
   --sans: "Familjen Grotesk", "Avenir Next", "Segoe UI", sans-serif;
   --serif: "Newsreader", "Iowan Old Style", Palatino, "Palatino Linotype", serif;
 }
@@ -38,7 +38,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: var(--sans);
   line-height: 1.45;
 }
 img { max-width: 100%; height: auto; }
@@ -98,14 +98,14 @@ main article h1, .piece h1 {
 }
 
 
-.jobs { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 1.4rem; padding: 1rem 1.3rem 2rem; }
-.jobs h1 { font-family: var(--sans); font-weight: 500; font-size: 3.4rem; line-height: 0.9; letter-spacing: -0.03em; margin: 0; }
-.jobs .line { font-size: 1.35rem; margin: 0.6rem 0; }
-.jobs .area { font-family: var(--sans); font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; }
-.jobs ol { list-style: none; padding: 0; margin: 0; }
-.jobs li + li { margin-top: 0.7rem; }
-.jobs a { display: grid; grid-template-columns: 9rem 1fr; grid-template-rows: auto auto auto; column-gap: 0.8rem; text-decoration: none; }
-.jobs img { grid-row: 1 / span 3; width: 9rem; height: 6.2rem; object-fit: cover; }
-.jobs .meta { font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.1em; }
-.jobs .title { font-size: 1.35rem; }
-.jobs .sum { color: var(--ink); font-size: 0.95rem; }
+.jobs { padding: 0 0 2rem; }
+.jobs .intro { padding: 0.75rem 1.2rem 0.65rem; }
+.jobs h1 { font-family: var(--sans); font-weight: 500; font-size: 2.8rem; line-height: 0.9; letter-spacing: -0.03em; margin: 0; }
+.jobs .line { font-family: var(--sans); font-size: 1.2rem; margin: 0.4rem 0 0.15rem; }
+.jobs .area { font-family: var(--sans); font-size: 0.95rem; margin: 0; }
+.jobs ol { list-style: none; padding: 0 0.45rem; margin: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.45rem; }
+.jobs a { display: block; text-decoration: none; }
+.jobs img { width: 100%; height: 16rem; object-fit: cover; display: block; }
+.jobs .meta { display: block; font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.08em; padding-top: 0.35rem; }
+.jobs .title { display: block; font-size: 1.2rem; }
+.jobs .sum { display: block; font-size: 0.92rem; }
